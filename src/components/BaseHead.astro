@@ -39,19 +39,11 @@ const ogLocale = t.ogLocale;
 	)
 }
 
-{/* Icons */}
+{/* Icons & Manifest */}
 <link href="/icon.svg" rel="icon" type="image/svg+xml" />
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" />
-{
-	import.meta.env.PROD && (
-		<>
-			{/* Favicon, Generated at build */}
-			<link href="/favicon-32x32.png" rel="icon" type="image/png" />
-			{/* Manifest */}
-			<link href="/manifest.webmanifest" rel="manifest" />
-		</>
-	)
-}
+<link href="/manifest.webmanifest" rel="manifest" />
 
 {/* Canonical URL */}
 <link href={canonicalURL} rel="canonical" />
